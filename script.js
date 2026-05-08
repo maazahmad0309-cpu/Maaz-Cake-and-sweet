@@ -1,0 +1,1 @@
+console.log("Maaz Cakes & Sweets website loaded");
